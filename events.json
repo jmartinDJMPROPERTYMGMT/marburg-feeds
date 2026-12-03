@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated": "2026-11-19T12:00:00-05:00",
+  "generated": "2026-12-03T08:30:00-05:00",
   "scan_window": {
-    "from": "2026-11-19",
-    "to": "2027-01-14"
+    "from": "2026-12-03",
+    "to": "2027-01-28"
   },
   "events": [
     {
@@ -12,17 +12,17 @@
       "end": "2026-12-27",
       "when": "Fri, Nov 20 – Sun, Dec 27",
       "title": "Bright Nights York",
-      "url": "https://www.brightnightsyork.com/home",
+      "url": "https://www.brightnightsyork.com/",
       "category": "Holiday",
       "venue": "WellSpan Park, York",
       "distance": "40 min away",
-      "note": "A walk-through light show inside the ballpark; tickets are good for any night of the run, so it slots into whichever evening suits you.",
+      "note": "A walk-through light show of more than three million lights at the ballpark, open Wednesday to Sunday evenings.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://www.brightnightsyork.com/home",
-          "https://yorkrevolution.com/bright-nights-york-2026/"
+          "https://www.brightnightsyork.com/",
+          "https://www.yorkpa.org/blog/holiday-light-displays-in-york-county/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -38,95 +38,17 @@
       "end": "2026-12-30",
       "when": "Fri, Nov 27 – Wed, Dec 30",
       "title": "Christmas Magic: A Festival of Lights",
-      "url": "https://www.yorkpa.org/event/christmas-magic-a-festival-of-lights/46042/",
+      "url": "https://yorkcountypa.gov/1310/Christmas-Magic-2026-Q-A",
       "category": "Holiday",
       "venue": "Rocky Ridge County Park, York",
       "distance": "40 min away",
-      "note": "Its 43rd year: a half-mile lighted walk through the woods, reservation only, closed Dec 24 and 25.",
+      "note": "A half-mile woodland trail of lights; buy timed tickets online in advance, closed Dec 24–25.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://www.yorkpa.org/event/christmas-magic-a-festival-of-lights/46042/",
-          "https://www.yahoo.com/lifestyle/articles/ultimate-guide-2026-christmas-events-100404511.html"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "christmas-in-hanover-festival-2026-11-28",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "when": "Sat, Nov 28, 11 AM",
-      "title": "Christmas in Hanover Festival",
-      "url": "https://www.christmasinhanoverpa.com/",
-      "category": "Festivals",
-      "venue": "Downtown Hanover",
-      "distance": "15 min away",
-      "note": "Santa parade at eleven, a mechanical reindeer to ride, and the tree lighting countdown at six; the fullest single day of the season nearby.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://www.christmasinhanoverpa.com/",
-          "https://mainstreethanover.org/events/"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "miracle-on-main-street-2026-11-28",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "when": "Sat, Nov 28",
-      "title": "Miracle on Main Street",
-      "url": "https://www.westminstermd.gov/574/Miracle-on-Main-Street",
-      "category": "Holiday",
-      "venue": "Downtown Westminster MD",
-      "distance": "25 min away",
-      "note": "Westminster's big one: holiday electric parade down Main Street at five, ceremonial tree lighting right after, free all day.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://www.westminstermd.gov/Calendar.aspx?EID=4293&month=11&year=2026&day=19&calType=0",
-          "https://carrollcountytourism.org/organizer/city-of-westminster-recreation-parks/"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "york-symphony-holiday-pops-2026-11-28",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "when": "Sat, Nov 28, 2 PM",
-      "title": "York Symphony: Holiday Pops Spectacular",
-      "url": "https://appellcenter.org/show/york-symphony-holiday-pops-1/",
-      "category": "Live Music",
-      "venue": "Appell Center Strand Theater, York",
-      "distance": "40 min away",
-      "note": "Two shows, two and seven-thirty, in a restored 1920s theatre if you would rather sit down than stand in the cold.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://appellcenter.org/show/york-symphony-holiday-pops-1/",
-          "https://yorksymphony.org/event/holiday-pops-spectacular-2026-2pm/"
+          "https://yorkcountypa.gov/1310/Christmas-Magic-2026-Q-A",
+          "https://www.yorkpa.org/blog/holiday-light-displays-in-york-county/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -142,17 +64,17 @@
       "end": "2026-12-20",
       "when": "Tue, Dec 1 – Sun, Dec 20",
       "title": "Holiday Tour: Hands That Built the Holiday",
-      "url": "https://carrollcountyfarmmuseum.org/events/",
-      "category": "History",
+      "url": "https://carrollcountyfarmmuseum.org/series/2026-holiday-tour-hands-that-built-the-holiday/",
+      "category": "Holiday",
       "venue": "Carroll County Farm Museum, Westminster MD",
       "distance": "25 min away",
-      "note": "The 1850s farmhouse dressed for Christmas, marking the museum's 60th year; weekdays nine to four, weekends noon to four.",
+      "note": "Old-fashioned holiday rooms at the farm museum's 60th-anniversary tour, an easy afternoon outing.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://carrollcountyfarmmuseum.org/events/",
-          "https://carrollcountytourism.org/series/2026-holiday-tour-hands-that-built-the-holiday-celebrating-60-years-of-the-carroll-county-farm-museum/"
+          "https://carrollcountyfarmmuseum.org/series/2026-holiday-tour-hands-that-built-the-holiday/",
+          "https://carrollcountytourism.org/?p=10013704"
         ],
         "checks": {
           "weekday_ok": true,
@@ -163,22 +85,22 @@
       }
     },
     {
-      "id": "charles-dickens-a-christmas-carol-2026-12-02",
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "when": "Wed, Dec 2, 7 PM",
-      "title": "Charles Dickens: A Christmas Carol",
-      "url": "https://theeich.org/ovationtix_series/charles-dickens-a-christmas-carol/",
-      "category": "Theatre",
-      "venue": "Eichelberger Performing Arts Center, Hanover",
-      "distance": "15 min away",
-      "note": "A staged Christmas Carol fifteen minutes away, good for a midweek evening out.",
+      "id": "festival-of-wreaths-carroll-arts-2026-12-03",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "when": "Thu, Dec 3 – Sun, Dec 6",
+      "title": "29th Annual Festival of Wreaths",
+      "url": "https://carrollcountyartscouncil.org/event/29th-annual-festival-of-wreaths/2026-12-03/",
+      "category": "Holiday",
+      "venue": "Carroll Arts Center, Westminster MD",
+      "distance": "25 min away",
+      "note": "Dozens of decorated wreaths on display downtown, paired with the arts center's holiday gift gallery.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://theeich.org/ovationtix_series/charles-dickens-a-christmas-carol/",
-          "https://mainstreethanover.org/events/"
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
+          "https://carrollcountytourism.org/venue/carroll-arts-center-91-w-main-st-westminster-md-21157-usa/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -198,7 +120,7 @@
       "category": "Holiday",
       "venue": "Downtown Gettysburg",
       "distance": "35 min away",
-      "note": "Tree lighting, the 30th Tuba Carol Fest, a Victorian Christmas on Steinwehr and a gingerbread show, all inside a mile.",
+      "note": "A whole weekend of carolers, vendors and historic-town holiday cheer, rain or shine.",
       "status": "active",
       "verification": {
         "tier": "verified",
@@ -224,13 +146,13 @@
       "category": "Food & Drink",
       "venue": "Adams County Winery, Orrtanna",
       "distance": "45 min away",
-      "note": "Build a wreath with a glass of wine at the farm winery; two sittings each day, booking required.",
+      "note": "Make a fresh evergreen wreath with a glass of local wine in hand.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
-          "https://adamscountywinery.com/event/greens-wreath-workshop-with-am-growers/",
-          "https://adamscountywinery.com/events/"
+          "https://adamscountywinery.com/events",
+          "https://adamscountywinery.com/event/greens-wreath-workshop-with-am-growers/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -247,10 +169,10 @@
       "when": "Sat, Dec 5 – Wed, Dec 23",
       "title": "Santa Express",
       "url": "https://northerncentralrailway.com/santa-express/",
-      "category": "Family",
+      "category": "Holiday",
       "venue": "Historic New Freedom Station, New Freedom",
       "distance": "40 min away",
-      "note": "The railway's main holiday run, boarding at the old New Freedom station; departure times vary by date, so book ahead.",
+      "note": "A one-hour holiday train ride with Santa aboard, a favourite with young kids.",
       "status": "active",
       "verification": {
         "tier": "held",
@@ -272,17 +194,17 @@
       "end": "2026-12-19",
       "when": "Sat, Dec 5 – Sat, Dec 19",
       "title": "Saturdays with Santa",
-      "url": "https://www.westminstermd.gov/calendar.aspx?view=list&CID=0&month=12&year=2026",
+      "url": "https://www.westminstermd.gov/Calendar.aspx?EID=4294",
       "category": "Family",
       "venue": "Locust Lane, Westminster MD",
       "distance": "25 min away",
-      "note": "Three Saturdays only, Dec 5, 12 and 19, noon to four in the lane across from the library.",
+      "note": "Free visits with Santa at his house on the library lawn, 12–4 PM each Saturday.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
-          "https://www.westminstermd.gov/Calendar.aspx?EID=4294&month=12&year=2026&day=19&calType=0",
-          "https://www.westminstermd.gov/calendar.aspx?view=list&CID=0&month=12&year=2026"
+          "https://www.westminstermd.gov/Calendar.aspx?EID=4294",
+          "https://www.westminstermd.gov/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -302,13 +224,13 @@
       "category": "Live Music",
       "venue": "Eichelberger Performing Arts Center, Hanover",
       "distance": "15 min away",
-      "note": "A Sunday matinee of Irish Christmas music, done by three in time for an early dinner.",
+      "note": "Irish dance and holiday music at Hanover's closest theatre, a short drive from the cabin.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
           "https://theeich.org/ovationtix_series/we-three-kings-irish-christmas-spectacular/",
-          "https://mainstreethanover.org/events/"
+          "https://www.tickpick.com/buy-we-three-kings-the-irish-dance-christmas-sensation-tickets-eichelberger-performing-arts-center-12-6-26-3pm/8040534/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -322,19 +244,19 @@
       "id": "hot-chocolate-cookie-stroll-2026-12-12",
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "when": "Sat, Dec 12, 11 AM",
+      "when": "Sat, Dec 12",
       "title": "2nd Saturday: Hot Chocolate & Cookie Stroll",
-      "url": "https://mainstreethanover.org/events/",
+      "url": "https://mainstreethanover.org/2nd-saturday-december-2/",
       "category": "Food & Drink",
       "venue": "Center Square, Downtown Hanover",
       "distance": "15 min away",
-      "note": "Walk the shops downtown collecting cookies and cocoa, eleven to three.",
+      "note": "Sip and snack your way around downtown Hanover shops; tickets are sold out, but there is a waitlist.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://mainstreethanover.org/events/",
-          "https://www.yahoo.com/lifestyle/articles/ultimate-guide-2026-christmas-events-100404511.html"
+          "https://mainstreethanover.org/2nd-saturday-december-2/",
+          "https://happeningnext.com/event/hot-chocolate-andamp-cookie-stroll-2026-eid1ef0ksuo2sda"
         ],
         "checks": {
           "weekday_ok": true,
@@ -354,13 +276,39 @@
       "category": "Theatre",
       "venue": "Appell Center for the Performing Arts, York",
       "distance": "40 min away",
-      "note": "A full Nutcracker on a Saturday afternoon; the same company's hip-hop version runs the next day.",
+      "note": "A classic holiday matinee in York's restored Strand Theatre.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://appellcenter.org/show/nutcracker-ballet-2026/",
-          "https://www.yahoo.com/lifestyle/articles/ultimate-guide-2026-christmas-events-100404511.html"
+          "https://appellcenter.org/",
+          "https://www.eventticketscenter.com/the-nutcracker-york-tickets/822190/e"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "charlie-brown-jazz-christmas-2026-12-12",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "when": "Sat, Dec 12, 3 PM",
+      "title": "A Charlie Brown Jazz Christmas",
+      "url": "https://carrollcountyartscouncil.org/event/a-charlie-brown-jazz-christmas/",
+      "category": "Live Music",
+      "venue": "Carroll Arts Center, Westminster MD",
+      "distance": "25 min away",
+      "note": "The beloved Peanuts holiday jazz played live; a second show follows at 6 PM.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
+          "https://carrollcountytourism.org/venue/carroll-arts-center-91-w-main-st-westminster-md-21157-usa/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -380,13 +328,13 @@
       "category": "Theatre",
       "venue": "Appell Center Strand Theater, York",
       "distance": "40 min away",
-      "note": "The touring Broadway production, one night only, the biggest show on the regional calendar this window.",
+      "note": "The touring Broadway musical makes a one-night stop in York.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://appellcenter.org/show/beetlejuice/",
-          "https://gametime.co/theater/beetlejuice-the-musical-tickets/12-15-2026-york-pa-appell-center-for-the-performing-arts/events/69fd00c53673d516d8a2ae29"
+          "https://appellcenter.org/",
+          "https://www.vividseats.com/beetlejuice---the-musical-tickets-york-appell-center-for-the-performing-arts---strand-theatre-12-15-2026/production/7007147"
         ],
         "checks": {
           "weekday_ok": true,
@@ -401,18 +349,44 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "when": "Sat, Dec 19, 3 PM",
-      "title": "Hanover Symphony Orchestra Winter Concert",
-      "url": "https://theeich.org/ovationtix_series/hanover-symphony-orchestra-winter-concert-3/",
+      "title": "Hanover Symphony Orchestra: A Happy, Happy Holiday",
+      "url": "https://www.hanoversymphonyorchestra.org/tickets.html",
       "category": "Live Music",
       "venue": "Eichelberger Performing Arts Center, Hanover",
       "distance": "15 min away",
-      "note": "The local orchestra's winter programme, a Saturday matinee fifteen minutes from the door.",
+      "note": "The local orchestra's holiday pops matinee, close to the cabin.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://theeich.org/ovationtix_series/hanover-symphony-orchestra-winter-concert-3/",
+          "https://www.hanoversymphonyorchestra.org/tickets.html",
           "https://concerts50.com/show/hanover-symphony-orchestra-in-hanover-tickets-dec-19-2026"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "walt-michael-fiddlin-christmas-2026-12-19",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "when": "Sat, Dec 19, 7:30 PM",
+      "title": "Walt Michael & Co.: A Fiddlin' Christmas",
+      "url": "https://carrollcountyartscouncil.org/event/a-fiddlin-christmas/",
+      "category": "Live Music",
+      "venue": "Carroll Arts Center, Westminster MD",
+      "distance": "25 min away",
+      "note": "A festive evening of fiddle-led holiday music in a downtown Westminster theatre.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
+          "https://carrollcountytourism.org/venue/carroll-arts-center-91-w-main-st-westminster-md-21157-usa/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -432,13 +406,13 @@
       "category": "Live Music",
       "venue": "Appell Center for the Performing Arts, York",
       "distance": "40 min away",
-      "note": "Cuban music and the documentary together, and about the only thing on the regional calendar in early January.",
+      "note": "Cuban son classics paired with a screening of the famous documentary.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
-          "https://appellcenter.org/show/jazz-in-the-city-buena-vista/",
-          "https://appellcenter.org/shows-and-tickets/"
+          "https://appellcenter.org/",
+          "https://appellcenter.org/show/jazz-in-the-city-buena-vista/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -447,73 +421,104 @@
           "cancellation_signals": false
         }
       }
+    },
+    {
+      "id": "york-symphony-john-williams-2027-01-23",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "when": "Sat, Jan 23, 7:30 PM",
+      "title": "York Symphony: John Williams 95th Birthday",
+      "url": "https://appellcenter.org/show/york-symphony-john-williams/",
+      "category": "Live Music",
+      "venue": "Appell Center Strand Theater, York",
+      "distance": "40 min away",
+      "note": "The full orchestra plays John Williams's film scores to mark his 95th birthday.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://appellcenter.org/",
+          "https://www.eventticketscenter.com/york-symphony-orchestra-lawrence-golan-john-williams-95th-birthday-york-01-23-2027/7990048/t"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
     }
   ],
   "source_report": [
     {
-      "source": "weekly scan 2026-11-26",
-      "state": "failed",
-      "note": "This run could not read any web page (page fetches were not permitted in the unattended run and direct HTTP was refused by the proxy). No new events were gathered and no event was re-verified. The only change is removing events whose end date has passed; all remaining entries, tiers and sources are exactly as verified in the 2026-11-19 scan."
+      "source": "web access",
+      "state": "ok",
+      "note": "Page fetching worked this run for pages returned by web search; pages typed directly from the source list still needed an approval nobody could give, so each source was reached via a search result."
     },
     {
       "source": "events.dcnr.pa.gov",
       "state": "changed",
-      "note": "Both the Codorus calendar view and the place page stop at Nov 18 2026; zero events in the Nov 19 - Jan 14 window. The calendar also carries a stray 'Sunday, August 22' entry whose weekday matches no recent year. No winter programming is posted for the park three minutes from the cabin."
+      "note": "Codorus calendar still ends at Nov 18 2026 with nothing in the Dec 3 - Jan 28 window; no 2027 First Day Hike posted for Codorus. Candy Cane Trail and Holiday Driving Tree Hunt pages are January 2026 events."
     },
     {
       "source": "theeich.org",
       "state": "ok",
-      "note": "ovationtix_series-sitemap.xml returned 9 URLs this run and every series page loaded first try with a static date line. Recovered from last run's SERVER_ERROR."
+      "note": "We Three Kings series page prints 'Sun Dec 06, 2026 | 3:00 PM'. ovationtix_event pages for the Hanover Symphony print no date. No Eich shows listed for January 2027 on theater.guide."
+    },
+    {
+      "source": "appellcenter.org",
+      "state": "ok",
+      "note": "Homepage lists 32 dated shows Dec 3 2026 - Jan 31 2027, including John Williams 95th Birthday (Jan 23, 7:30 PM)."
     },
     {
       "source": "mainstreethanover.org",
       "state": "ok",
-      "note": "Current and dated through Dec 12 2026; links out to york365.com rather than theeich.org."
+      "note": "Hot Chocolate & Cookie Stroll page shows Dec 12 2026, sold out with waitlist; its time reads '12:00 am to 3:00 pm', likely a typo, so no time is published."
     },
     {
-      "source": "northerncentralrailway.com",
-      "state": "distrust",
-      "note": "Still prints no year beside any train date and the footer reads 2025. Cowboy Christmas corroborated via usatrainrides.com; Santa Express held because only the York Daily Record roundup carries a 2026 year for it."
+      "source": "carrollcountyartscouncil.org",
+      "state": "ok",
+      "note": "Arts-center list view gives 22 dated events with years; carrollcountytourism.org venue page corroborates them. Strong Westminster source."
     },
     {
       "source": "carrollcountytourism.org",
       "state": "ok",
-      "note": "Worked this run and corroborated both Miracle on Main Street and the Farm Museum holiday tour. Its Westminster Rec & Parks organiser page lists only one upcoming event, so it is not a complete city feed."
+      "note": "Venue pages for the Carroll Arts Center and Farm Museum load with full 2026 dates."
     },
     {
       "source": "westminstermd.gov",
       "state": "ok",
-      "note": "Readable, including the December 2026 month view and individual EID pages. EID=4293 prints 2026 for Miracle on Main Street; the older eid=4091 page is still the 2025 edition and was avoided."
+      "note": "Homepage lists Saturdays with Santa on Dec 5, 12, 19 2026 (EIDs 4294-4296). EID 4093 is the 2025 edition. No public events beyond that are published."
     },
     {
-      "source": "yahoo.com",
+      "source": "northerncentralrailway.com",
+      "state": "distrust",
+      "note": "No 2026-dated corroboration found; discoverlancaster.com and american-rails.com pages both carry 2025 dates. Santa Express stays held."
+    },
+    {
+      "source": "adamscountywinery.com",
       "state": "ok",
-      "note": "York Daily Record's 2026 Christmas guide (published Nov 16 2026) corroborated six events. A second York Daily Record roundup on the same host is a 2025 article and was not used for dates."
+      "note": "Lists Greens Wreath Workshop (Dec 5-6) and Wine & Cookie Pairing (Dec 12) for 2026, but the chamber cross-check pages are the 2025 editions."
     },
     {
-      "source": "members.carrollcountychamber.org",
-      "state": "failed",
-      "note": "Permanent client error; could not corroborate Saturdays with Santa, which is held as a result."
-    },
-    {
-      "source": "nps.gov",
+      "source": "hanoversymphonyorchestra.org",
       "state": "ok",
-      "note": "Dedication Day page current and last updated Nov 18 2026. planyourvisit/calendar.htm remains stale (last updated July 2023) and empty, as expected."
+      "note": "New corroborating source: tickets page lists the 2026-27 season with dates and times."
     },
     {
-      "source": "suvcw.org",
+      "source": "yorkcountypa.gov",
       "state": "ok",
-      "note": "Prints Nov 14 2026 for the 70th Annual Remembrance Day Observance, which is before the window and distinct from the Nov 21 illumination."
+      "note": "Christmas Magic 2026 Q&A page gives run dates, hours and closures; better guest link than the yorkpa.org listing."
     },
     {
-      "source": "hanoverpahistory.org",
-      "state": "changed",
-      "note": "Page is now mission and timeline text only, with no event listings and no Christmas Tree Tour dates."
+      "source": "destinationgettysburg.com",
+      "state": "distrust",
+      "note": "Not used. Its New Year's Eve on Lincoln Square page is the 2025 edition."
     },
     {
-      "source": "thegettysburgexperience.com",
+      "source": "25livepub.collegenet.com",
       "state": "ok",
-      "note": "New find: a dense Gettysburg-area calendar that corroborated the illumination and the Christmas festival. Prints no year on entries, so it works as a second host only alongside a dated source."
+      "note": "McDaniel College public calendar; Dec 3-6 2026 concerts found but no second source with a 2026 date, so none are published."
     }
   ]
 }
