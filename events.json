@@ -1,28 +1,28 @@
 {
   "feed_version": 1,
-  "generated": "2026-12-17T07:30:00-05:00",
+  "generated": "2026-12-24T07:30:00-05:00",
   "scan_window": {
-    "from": "2026-12-17",
-    "to": "2027-02-11"
+    "from": "2026-12-24",
+    "to": "2027-02-18"
   },
   "events": [
     {
       "id": "bright-nights-york-2026-11-20",
-      "start": "2026-11-20",
+      "start": "2026-12-26",
       "end": "2026-12-27",
-      "when": "Fri, Nov 20 – Sun, Dec 27",
+      "when": "Sat, Dec 26 – Sun, Dec 27, 5 PM",
       "title": "Bright Nights York",
       "url": "https://www.brightnightsyork.com/",
       "category": "Holiday",
       "venue": "WellSpan Park, York",
       "distance": "40 min away",
-      "note": "Drive-through and walk-through holiday light show with millions of lights at the ballpark; open Thursday to Sunday nights through Dec 27.",
+      "note": "Last weekend to stroll the ballpark's holiday light show before it closes Dec 27.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://www.brightnightsyork.com/",
-          "https://uncoveringpa.com/bright-nights-york"
+          "https://www.oursportscentral.com/services/releases/bright-nights-tickets-on-sale/n-6419103",
+          "https://downtownyorkpa.com/bright-nights/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -34,281 +34,72 @@
     },
     {
       "id": "christmas-magic-festival-of-lights-2026-11-27",
-      "start": "2026-11-27",
+      "start": "2026-12-26",
       "end": "2026-12-30",
-      "when": "Fri, Nov 27 – Wed, Dec 30",
+      "when": "Sat, Dec 26 – Wed, Dec 30",
       "title": "Christmas Magic: A Festival of Lights",
       "url": "https://yorkcountypa.gov/1310/Christmas-Magic-2026-Q-A",
       "category": "Holiday",
       "venue": "Rocky Ridge County Park, York",
       "distance": "40 min away",
-      "note": "Half-mile walking trail through hundreds of thousands of lights in a wooded county park; closed Christmas Eve and Christmas Day.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://yorkcountypa.gov/1310/Christmas-Magic-2026-Q-A",
-          "https://uncoveringpa.com/?p=58448"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "holiday-tour-hands-that-built-the-holiday-2026-12-01",
-      "start": "2026-12-01",
-      "end": "2026-12-20",
-      "when": "Tue, Dec 1 – Sun, Dec 20",
-      "title": "Holiday Tour: Hands That Built the Holiday",
-      "url": "https://carrollcountyfarmmuseum.org/series/2026-holiday-tour-hands-that-built-the-holiday/",
-      "category": "Holiday",
-      "venue": "Carroll County Farm Museum, Westminster MD",
-      "distance": "25 min away",
-      "note": "Old-fashioned holiday rooms at the farm museum's 60th-anniversary tour, an easy afternoon outing.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://carrollcountyfarmmuseum.org/series/2026-holiday-tour-hands-that-built-the-holiday/",
-          "https://carrollcountytourism.org/?p=10013704"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "santa-in-the-schoolhouse-farm-museum-2026-12-12",
-      "start": "2026-12-12",
-      "end": "2026-12-20",
-      "when": "Sat, Dec 12 – Sun, Dec 20",
-      "title": "Santa in the Schoolhouse",
-      "url": "https://carrollcountyfarmmuseum.org/series/farm-museum-santa-in-the-schoolhouse/",
-      "category": "Family",
-      "venue": "Carroll County Farm Museum, Westminster MD",
-      "distance": "25 min away",
-      "note": "Kids can visit Santa in a one-room historic schoolhouse, 12–4 PM on the two remaining weekends.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://carrollcountyfarmmuseum.org/series/farm-museum-santa-in-the-schoolhouse/",
-          "https://carrollcountytourism.org/event/farm-museum-santa-in-the-schoolhouse/2026-12-13/"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "a-gettysburg-christmas-majestic-2026-12-18",
-      "start": "2026-12-18",
-      "end": "2026-12-19",
-      "when": "Fri, Dec 18 – Sat, Dec 19",
-      "title": "A Gettysburg Christmas at the Majestic",
-      "url": "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=f0d45067-309c-4c56-993e-46ef6f731c1f",
-      "category": "Holiday",
-      "venue": "Majestic Theater, Gettysburg",
-      "distance": "35 min away",
-      "note": "A holiday family comedy-drama set in Gettysburg, shown at the restored 1925 Majestic, with Friday evening and Saturday matinee and evening showings.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=f0d45067-309c-4c56-993e-46ef6f731c1f",
-          "https://www.vividseats.com/a-gettysburg-christmas---film-tickets--theater-arts-and-theater/performer/545555"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "hanover-symphony-winter-concert-2026-12-19",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "when": "Sat, Dec 19, 3 PM",
-      "title": "Hanover Symphony Orchestra: A Happy, Happy Holiday",
-      "url": "https://www.hanoversymphonyorchestra.org/tickets.html",
-      "category": "Live Music",
-      "venue": "Eichelberger Performing Arts Center, Hanover",
-      "distance": "15 min away",
-      "note": "The local orchestra's holiday pops matinee, close to the cabin.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://www.hanoversymphonyorchestra.org/tickets.html",
-          "https://www.eventticketscenter.com/hanover-symphony-orchestra-hanover-tickets/1457138/e"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "santa-express-ncr-2026-12-05",
-      "start": "2026-12-05",
-      "end": "2026-12-23",
-      "when": "Sat, Dec 5 – Wed, Dec 23",
-      "title": "Santa Express",
-      "url": "https://northerncentralrailway.com/santa-express/",
-      "category": "Holiday",
-      "venue": "Historic New Freedom Station, New Freedom",
-      "distance": "40 min away",
-      "note": "A one-hour holiday train ride with Santa aboard, a favourite with young kids.",
+      "note": "A walk-through woodland light trail in a county park, open nightly through Dec 30.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
-          "https://northerncentralrailway.com/santa-express/",
-          "https://www.yahoo.com/lifestyle/articles/ultimate-guide-2026-christmas-events-100404511.html"
+          "https://uncoveringpa.com/?p=58448",
+          "https://www.bringfido.com/event/15154"
         ],
         "checks": {
           "weekday_ok": true,
           "in_window": true,
           "corroborated": false,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "saturdays-with-santa-westminster-2026-12-05",
-      "start": "2026-12-05",
-      "end": "2026-12-19",
-      "when": "Sat, Dec 5 – Sat, Dec 19",
-      "title": "Saturdays with Santa",
-      "url": "https://www.westminstermd.gov/Calendar.aspx?EID=4294",
-      "category": "Family",
-      "venue": "Locust Lane, Westminster MD",
-      "distance": "25 min away",
-      "note": "Free visits with Santa at his house on Locust Lane downtown, 12–4 PM on the remaining Saturdays (Dec 12 and 19).",
-      "status": "active",
-      "verification": {
-        "tier": "held",
-        "sources": [
-          "https://www.westminstermd.gov/Calendar.aspx?EID=4294",
-          "https://www.westminstermd.gov/"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": false,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "danny-paisley-southern-grass-carroll-arts-2026-12-19",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "when": "Sat, Dec 19, 7:30 PM",
-      "title": "Danny Paisley and the Southern Grass",
-      "url": "https://carrollcountyartscouncil.org/event/a-fiddlin-christmas/",
-      "category": "Live Music",
-      "venue": "Carroll Arts Center, Westminster MD",
-      "distance": "25 min away",
-      "note": "Award-winning traditional bluegrass in a downtown Westminster theatre.",
-      "status": "active",
-      "verification": {
-        "tier": "held",
-        "sources": [
-          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
-          "https://carrollcountyartscouncil.org/event/a-fiddlin-christmas/"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": false,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "walt-michael-fiddlin-christmas-2026-12-19",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "when": "Sat, Dec 19, 7:30 PM",
-      "title": "Walt Michael & Co.: A Fiddlin' Christmas",
-      "url": "https://carrollcountyartscouncil.org/event/a-fiddlin-christmas/",
-      "category": "Live Music",
-      "venue": "Carroll Arts Center, Westminster MD",
-      "distance": "25 min away",
-      "note": "Cancelled by the arts center; Danny Paisley and the Southern Grass are listed in this slot instead.",
-      "status": "cancelled",
-      "verification": {
-        "tier": "held",
-        "sources": [
-          "https://carrollcountyartscouncil.org/event/a-fiddlin-christmas/",
-          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": false,
-          "cancellation_signals": true
-        }
-      }
-    },
-    {
-      "id": "my-first-maryland-nutcracker-2026-12-20",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "when": "Sun, Dec 20, 2 PM",
-      "title": "My First Maryland Nutcracker",
-      "url": "https://carrollcountyartscouncil.org/event/md-nutcracker/",
-      "category": "Theatre",
-      "venue": "Carroll Arts Center, Westminster MD",
-      "distance": "25 min away",
-      "note": "A one-hour Nutcracker by Ballet Embody, sized for young children and first-timers.",
-      "status": "active",
-      "verification": {
-        "tier": "verified",
-        "sources": [
-          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
-          "https://carrollcountytourism.org/organizer/carroll-arts-council"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": true,
           "cancellation_signals": false
         }
       }
     },
     {
       "id": "hanover-christmas-tree-tours-2026-12-18",
-      "start": "2026-12-18",
+      "start": "2026-12-26",
       "end": "2027-01-08",
-      "when": "Fri, Dec 18 – Fri, Jan 8",
+      "when": "Sat, Dec 26 – Fri, Jan 8",
       "title": "Christmas Tree Tours at the Warehime-Myers Mansion",
       "url": "https://hanoverpahistory.org/christmas-tree-tours/",
       "category": "Holiday",
       "venue": "Warehime-Myers Mansion, Hanover",
       "distance": "15 min away",
-      "note": "Dozens of decorated trees fill a Victorian mansion and the town history museum; set tour times on selected days.",
+      "note": "Decorated trees fill a historic downtown mansion on select days into early January.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
           "https://mainstreethanover.org/events/?view=list",
-          "https://hanoverpahistory.org/christmas-tree-tours/"
+          "https://hanoverpahistory.org/events/15th-annual-christmas-tree-tours-3/"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": false,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "souper-weekends-adams-county-winery-2026-12-26",
+      "start": "2026-12-26",
+      "end": "2027-01-03",
+      "when": "Sat, Dec 26 – Sun, Jan 3, 11 AM",
+      "title": "Souper Weekends at the Farm Winery",
+      "url": "https://adamscountywinery.com/events",
+      "category": "Food & Drink",
+      "venue": "Adams County Winery, Orrtanna",
+      "distance": "45 min away",
+      "note": "Warm soup and wine at the farm tasting room on the holiday weekends.",
+      "status": "active",
+      "verification": {
+        "tier": "held",
+        "sources": [
+          "https://adamscountywinery.com/event/souper-weekends-dec26/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -328,13 +119,13 @@
       "category": "Outdoors",
       "venue": "Codorus State Park, Glenville",
       "distance": "3 min away",
-      "note": "Start the new year with a guided hike through the park's woods and fields to views of Lake Marburg.",
+      "note": "Start the new year with a ranger-led walk at the lake just minutes from the cabin.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
           "https://events.dcnr.pa.gov/event/first-day-hike-9898",
-          "https://events.dcnr.pa.gov/first-day-hikes"
+          "https://events.dcnr.pa.gov/calendar/day/2027/1/1"
         ],
         "checks": {
           "weekday_ok": true,
@@ -348,24 +139,101 @@
       "id": "jazz-in-the-city-buena-vista-2027-01-08",
       "start": "2027-01-08",
       "end": "2027-01-08",
-      "when": "Fri, Jan 8",
+      "when": "Fri, Jan 8, 5:30 PM",
       "title": "Jazz in the City: Buena Vista Social Club Concert & Film",
       "url": "https://appellcenter.org/show/jazz-in-the-city-buena-vista/",
       "category": "Live Music",
-      "venue": "Appell Center for the Performing Arts, York",
+      "venue": "Appell Center Capitol Theatre, York",
       "distance": "40 min away",
-      "note": "Cuban son classics paired with a screening of the famous documentary.",
+      "note": "An early-evening Cuban music night downtown, easy to pair with dinner in York.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://appellcenter.org/show/jazz-in-the-city-buena-vista/",
-          "https://www.tickpick.com/buy-jazz-in-the-city-bueno-vista-social-club-tickets-capitol-theatre-at-appell-center-for-the-performing-arts-1-8-27-5pm/8394547/"
+          "https://www.tickpick.com/buy-jazz-in-the-city-bueno-vista-social-club-tickets-capitol-theatre-at-appell-center-for-the-performing-arts-1-8-27-5pm/8394547/",
+          "https://concertfix.com/concerts/york-pa+strand-theatre-at-appell-center-for-the-performing-arts"
         ],
         "checks": {
           "weekday_ok": true,
           "in_window": true,
           "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "gettysburg-winter-lecture-series-2027-01-09",
+      "start": "2027-01-09",
+      "end": "2027-03-07",
+      "when": "Sat, Jan 9 – Sun, Mar 7, 1:30 PM",
+      "title": "Gettysburg Winter Lecture Series",
+      "url": "https://www.nps.gov/thingstodo/gettysburg-winter-programs.htm",
+      "category": "History",
+      "venue": "Gettysburg National Military Park Museum & Visitor Center, Gettysburg",
+      "distance": "35 min away",
+      "note": "Free weekend afternoon talks by park rangers and historians; tickets handed out the same day.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://nps.gov/thingstodo/gettysburg-winter-programs.htm",
+          "https://oazis.app/en/event/winter-lecture-series"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "john-candy-i-like-me-flicc-2027-01-15",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "when": "Fri, Jan 15, 7:30 PM",
+      "title": "FLICC Documentary Series: John Candy: I Like Me",
+      "url": "https://carrollcountyartscouncil.org/event/john-candy-i-like-me-2/",
+      "category": "Theatre",
+      "venue": "Carroll Arts Center, Westminster MD",
+      "distance": "25 min away",
+      "note": "A feel-good documentary night in the restored Main Street theatre in downtown Westminster.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events",
+          "https://carrollcountytourism.org/organizer/carroll-arts-council"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "dancing-with-the-local-stars-gettysburg-2027-01-15",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "when": "Fri, Jan 15, 7 PM",
+      "title": "Dancing With the Local Stars",
+      "url": "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b",
+      "category": "Family",
+      "venue": "Majestic Theater, Gettysburg",
+      "distance": "35 min away",
+      "note": "A lighthearted local dance competition at Gettysburg's historic theatre.",
+      "status": "active",
+      "verification": {
+        "tier": "held",
+        "sources": [
+          "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": false,
           "cancellation_signals": false
         }
       }
@@ -380,7 +248,7 @@
       "category": "Outdoors",
       "venue": "Majestic Theater, Gettysburg",
       "distance": "35 min away",
-      "note": "An evening of short adventure and environmental documentaries from the Telluride festival, a good winter-night outing.",
+      "note": "An evening of short adventure and outdoor films, a good fit for a winter weekend away.",
       "status": "active",
       "verification": {
         "tier": "verified",
@@ -406,13 +274,13 @@
       "category": "Live Music",
       "venue": "Appell Center Strand Theater, York",
       "distance": "40 min away",
-      "note": "The full orchestra plays John Williams's film scores to mark his 95th birthday.",
+      "note": "Big-screen film scores played live by the orchestra, crowd-pleasing for couples and families.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://americanarenas.com/city/york-events/january/",
-          "https://www.tickpick.com/buy-york-symphony-orchestra-lawrence-golan-john-williams-95th-birthday-tickets-strand-theatre-at-appell-center-for-the-performing-arts-1-23-27-7pm/7990048/"
+          "https://americanarenas.com/venue/strand-theatre-at-appell-center-for-the-performing-arts/",
+          "https://concertfix.com/tours/york-symphony-orchestra-lawrence-golan-john-williams-95th-birthday+strand-theatre-at-appell-center-for-the-performing-arts+york-pa"
         ],
         "checks": {
           "weekday_ok": true,
@@ -432,7 +300,7 @@
       "category": "Theatre",
       "venue": "Eichelberger Performing Arts Center, Hanover",
       "distance": "15 min away",
-      "note": "A touring illusionist show of visual magic at the closest theatre to the cabin.",
+      "note": "A touring illusion show at Hanover's own performing arts centre.",
       "status": "active",
       "verification": {
         "tier": "held",
@@ -457,12 +325,12 @@
       "category": "Live Music",
       "venue": "Carroll Arts Center, Westminster MD",
       "distance": "25 min away",
-      "note": "Maryland roots-rock band June Star plays an intimate downtown theatre show.",
+      "note": "A local roots-rock band in an intimate downtown theatre, with Main Street dining nearby.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://carrollcountyartscouncil.org/events/category/arts-center-events/list",
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events",
           "https://carrollcountytourism.org/organizer/carroll-arts-council"
         ],
         "checks": {
@@ -480,16 +348,16 @@
       "when": "Sat, Jan 30, 7:30 PM",
       "title": "A Taste of Ireland",
       "url": "https://appellcenter.org/shows-and-tickets/",
-      "category": "Live Music",
+      "category": "Theatre",
       "venue": "Appell Center Strand Theater, York",
       "distance": "40 min away",
-      "note": "High-energy Irish dance and live music, a lively winter Saturday night out in York.",
+      "note": "High-energy Irish dance and live music on a Saturday night in York.",
       "status": "active",
       "verification": {
         "tier": "verified",
         "sources": [
           "https://happeningnext.com/event/a-taste-of-ireland-york-eid1ar65r4k2q",
-          "https://americanarenas.com/city/york-events/january/"
+          "https://americanarenas.com/venue/strand-theatre-at-appell-center-for-the-performing-arts/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -509,7 +377,7 @@
       "category": "Live Music",
       "venue": "Majestic Theater, Gettysburg",
       "distance": "35 min away",
-      "note": "Jazz bassist John Clayton joins the string quartet ETHEL for a program blending Thelonious Monk and Bach.",
+      "note": "A jazz bassist and string quartet bridge Monk and Bach in an evening concert.",
       "status": "active",
       "verification": {
         "tier": "held",
@@ -535,17 +403,71 @@
       "category": "Live Music",
       "venue": "Carroll Arts Center, Westminster MD",
       "distance": "25 min away",
-      "note": "A tribute night of country standards from Patsy Cline and Johnny Cash to Reba in the restored downtown theatre.",
+      "note": "A night of country standards at the downtown Westminster theatre.",
       "status": "active",
       "verification": {
         "tier": "held",
         "sources": [
-          "https://carrollcountyartscouncil.org/event/classic-country-hits/"
+          "https://carrollcountyartscouncil.org/event/classic-country-hits/",
+          "https://carrollcountyartscouncil.org/events/category/arts-center-events"
         ],
         "checks": {
           "weekday_ok": true,
           "in_window": true,
           "corroborated": false,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "paws-kisses-hike-codorus-2027-02-14",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "when": "Sun, Feb 14, 9:30 AM",
+      "title": "Paws & Kisses Hike",
+      "url": "https://events.dcnr.pa.gov/event/paws-kisses-hike",
+      "category": "Outdoors",
+      "venue": "Codorus State Park, Glenville",
+      "distance": "3 min away",
+      "note": "A gentle one-mile Valentine's morning walk for guests and their leashed dogs.",
+      "status": "active",
+      "verification": {
+        "tier": "held",
+        "sources": [
+          "https://events.dcnr.pa.gov/event/paws-kisses-hike",
+          "https://events.dcnr.pa.gov/codorus_state_park/calendar"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": false,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "punch-brothers-jeff-tweedy-appell-2027-02-17",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "when": "Wed, Feb 17, 7:30 PM",
+      "title": "Punch Brothers & Jeff Tweedy: PB&J Tour",
+      "url": "https://appellcenter.org/shows-and-tickets/",
+      "category": "Live Music",
+      "venue": "Appell Center Strand Theater, York",
+      "distance": "40 min away",
+      "note": "The opening night of a national tour, with the bluegrass band and Wilco's frontman trading songs.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://www.eventworld.com/punch-brothers-and-jeff-tweedy-york-tickets-02-17-2027/event/615383",
+          "https://concertfix.com/tours/punch-brothers-jeff-tweedy+strand-theatre-at-appell-center-for-the-performing-arts+york-pa",
+          "https://jambase.com/article/punch-brothers-jeff-tweedy-pbj-tour-dates-2027"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
           "cancellation_signals": false
         }
       }
@@ -555,67 +477,82 @@
     {
       "source": "web access",
       "state": "changed",
-      "note": "Direct fetches of listed source URLs were again refused (no approval in an unattended run); pages were reached only via web-search result links, so several primary sources could not be opened."
+      "note": "Direct fetches of the listed source URLs were refused again (no one there to approve them in an unattended run); pages were reached only through web-search result links."
     },
     {
       "source": "events.dcnr.pa.gov",
-      "state": "failed",
-      "note": "Only a stale cached copy (Oct-Nov 2026 events) was readable; no Codorus programs could be confirmed for late Dec-Feb. First Day Hike stays held."
+      "state": "ok",
+      "note": "Codorus calendar readable: First Day Hike Jan 1 2027 8am, Paws & Kisses Hike Feb 14 2027, Winter Songbirds educator workshop Feb 19 (educators only, skipped). No second host for either public event, so both held."
     },
     {
       "source": "appellcenter.org",
       "state": "failed",
-      "note": "Not reachable directly; Appell shows checked via americanarenas.com, happeningnext.com and tickpick.com. Nothing found Feb 1-11 2027."
+      "note": "Not reachable directly; Appell shows confirmed through concertfix.com, americanarenas.com, tickpick.com, happeningnext.com, eventworld.com."
+    },
+    {
+      "source": "concertfix.com",
+      "state": "ok",
+      "note": "Useful new cross-check: lists the full Appell Center calendar with times (Jan 8 Jazz in the City 5:30pm through Feb 18)."
     },
     {
       "source": "theeich.org",
       "state": "failed",
-      "note": "Sitemaps not reachable; ovationtix_event pages print no date. Vitaly (Jan 28 2027) found only on theater.guide, so held."
+      "note": "Sitemaps not reachable. Only Vitaly (Jan 28) found, on theater.guide alone; held. No Jan-Feb shows in the fall-season announcement."
     },
     {
       "source": "westminstermd.gov",
       "state": "failed",
-      "note": "Calendar not reachable this run; Saturdays with Santa still uncorroborated (held). No city signature events fall in the window."
+      "note": "Calendar not reachable; the Events & Strolls page prints no dates. No city signature event falls in this window."
     },
     {
       "source": "carrollcountyartscouncil.org",
       "state": "ok",
-      "note": "Arts-center list readable through Feb 6 2027; centre closed Dec 21-Jan 4. Walt Michael & Co. cancelled; Danny Paisley in that slot. FLICC documentary series Fridays in January."
+      "note": "Readable through Feb 26 2027; centre closed Dec 21-Jan 4. FLICC documentaries Fridays in January; June Star Jan 30; Classic Country Hits Feb 6 (not on tourism site yet)."
     },
     {
       "source": "carrollcountytourism.org",
       "state": "ok",
-      "note": "Organizer page corroborates Carroll Arts Center dates but still lists the cancelled Walt Michael show."
+      "note": "Organizer page corroborates January Carroll Arts Center listings."
     },
     {
       "source": "gettysburgmajestic.org",
       "state": "ok",
-      "note": "Calendar readable: A Gettysburg Christmas Dec 18-19, Dancing With the Local Stars Jan 15, Mountainfilm Jan 22, Renoir film Feb 1, John Clayton & ETHEL Feb 5."
+      "note": "Stored copy from Dec 23: Dancing With the Local Stars Jan 15, Mountainfilm Jan 22, Renoir film Feb 1, John Clayton & ETHEL Feb 5. engage.gettysburg.edu pages are empty shells."
+    },
+    {
+      "source": "nps.gov",
+      "state": "ok",
+      "note": "Winter Lecture Series 2027: weekends 1:30pm, Jan 9-Mar 7, Museum & Visitor Center; corroborated on oazis.app."
     },
     {
       "source": "mainstreethanover.org",
       "state": "ok",
-      "note": "Event list shows Hanover Area Historical Society Christmas Tree Tours Dec 18-Jan 8; hanoverpahistory.org pages are 2025-season, so held."
+      "note": "Lists Christmas Tree Tours dates Dec 26 2026-Jan 8 2027; hanoverpahistory.org pages are still the 2025 season, so held. Valen-Tour page is the 2026 edition."
     },
     {
       "source": "adamscountywinery.com",
       "state": "ok",
-      "note": "Souper Weekends Dec 19-Jan 3 (11am-4pm) listed; no second host, left out."
+      "note": "Souper Weekends Dec 26-27 and Jan 2-3, 11am-4pm, Orrtanna; calendar shows only through Jan 3; no second host, held."
     },
     {
-      "source": "carrollcountyfarmmuseum.org",
-      "state": "ok",
-      "note": "Free museum admission Jan 15-Feb 2 2027 and county 190th birthday Jan 30 listed; minor, left out."
+      "source": "uncoveringpa.com",
+      "state": "changed",
+      "note": "Christmas Magic page states Nov 27-Dec 30 2026 but is an old article updated in place; official yorkcountypa.gov page not reachable this run, so Christmas Magic dropped to held."
     },
     {
-      "source": "northerncentralrailway.com",
+      "source": "yorkcity.org",
       "state": "distrust",
-      "note": "Still no 2026-dated corroboration for Santa Express (discoverlancaster copy is 2025)."
+      "note": "New Year's Eve White Rose Drop page is the 2025 edition; no 2026 announcement found, left out."
     },
     {
       "source": "destinationgettysburg.com",
       "state": "distrust",
-      "note": "Not used per standing instruction; it carries a 'New Year's Eve 2026 on Lincoln Square' page that no other host confirmed, so left out."
+      "note": "Not used per standing instruction; its 'New Year's Eve 2026 on Lincoln Square' listing had no other host, left out."
+    },
+    {
+      "source": "unionmills.org",
+      "state": "ok",
+      "note": "No public events Dec 24-Feb 18; season resumes in April."
     }
   ]
 }
