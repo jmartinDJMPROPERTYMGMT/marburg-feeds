@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated": "2026-12-24T10:30:00-05:00",
+  "generated": "2026-12-24T12:30:00-05:00",
   "scan_window": {
     "from": "2026-12-24",
     "to": "2027-02-18"
@@ -95,12 +95,13 @@
       "category": "Food & Drink",
       "venue": "Adams County Winery, Orrtanna",
       "distance": "45 min away",
-      "note": "Warm soup and wine at the farm tasting room on the holiday weekends.",
+      "note": "Warm soup and wine at the farm tasting room on the two holiday weekends (Sat–Sun).",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
-          "https://adamscountywinery.com/event/souper-weekends-dec26/"
+          "https://adamscountywinery.com/event/souper-weekends-dec26/",
+          "https://adamscountywinery.com/event/souper-weekends-at-the-farm-winery-3/"
         ],
         "checks": {
           "weekday_ok": true,
@@ -123,7 +124,7 @@
       "note": "Start the new year with a ranger-led walk at the lake just minutes from the cabin.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
           "https://events.dcnr.pa.gov/event/first-day-hike-9898",
           "https://events.dcnr.pa.gov/calendar/day/2027/1/1"
@@ -202,7 +203,7 @@
       "note": "A lighthearted local dance competition at Gettysburg's historic theatre.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
           "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b"
         ],
@@ -398,6 +399,31 @@
       }
     },
     {
+      "id": "art-on-screen-renoir-love-majestic-2027-02-01",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "when": "Mon, Feb 1, 12 PM & 7 PM",
+      "title": "Art on Screen: Renoir & Love",
+      "url": "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=aa5c682b-b1a5-4525-b21b-4f75a5a54532",
+      "category": "Theatre",
+      "venue": "Majestic Theater, Gettysburg",
+      "distance": "35 min away",
+      "note": "A big-screen art documentary on Renoir, an easy matinee or evening out in Gettysburg.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=aa5c682b-b1a5-4525-b21b-4f75a5a54532"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": false,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
       "id": "john-clayton-ethel-majestic-2027-02-05",
       "start": "2027-02-05",
       "end": "2027-02-05",
@@ -410,7 +436,7 @@
       "note": "A jazz bassist and string quartet bridge Monk and Bach in an evening concert.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
           "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=d7033b5b-66a9-4435-8815-c11a60e960cf",
           "https://www.bandsintown.com/e/108599663"
@@ -436,7 +462,7 @@
       "note": "A night of country standards at the downtown Westminster theatre.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
           "https://carrollcountyartscouncil.org/event/classic-country-hits/",
           "https://carrollcountyartscouncil.org/events/category/arts-center-events"
@@ -488,7 +514,7 @@
       "note": "A gentle one-mile Valentine's morning walk for guests and their leashed dogs.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
           "https://events.dcnr.pa.gov/event/paws-kisses-hike",
           "https://events.dcnr.pa.gov/codorus_state_park/calendar"
@@ -534,12 +560,12 @@
     {
       "source": "web access",
       "state": "ok",
-      "note": "Re-run with Jason present to approve fetches: primary venue pages opened directly."
+      "note": "Third run of Dec 24 under the updated rule: events held only for lacking a second host were re-checked on their organiser pages and promoted."
     },
     {
       "source": "events.dcnr.pa.gov",
       "state": "ok",
-      "note": "Codorus calendar readable: First Day Hike Jan 1 2027 8am, Paws & Kisses Hike Feb 14 2027, Winter Songbirds educator workshop Feb 19 (educators only, skipped). No second host for either public event, so both held."
+      "note": "Codorus calendar shows only First Day Hike (Fri Jan 1 2027, 8am) and Paws & Kisses Hike (Sun Feb 14 2027, 9:30am) for the public, both now verified on DCNR pages; Winter Songbirds Feb 19 is educators-only. Storybook Stroll and Maple Sugaring pages found by search are 2026 editions."
     },
     {
       "source": "appellcenter.org",
@@ -564,7 +590,7 @@
     {
       "source": "carrollcountyartscouncil.org",
       "state": "ok",
-      "note": "Readable through Feb 26 2027; centre closed Dec 21-Jan 4. FLICC documentaries Fridays in January; June Star Jan 30; Classic Country Hits Feb 6 (not on tourism site yet)."
+      "note": "Readable through Feb 26 2027; centre closed Dec 21-Jan 4. FLICC documentaries Fridays in January; June Star Jan 30; Classic Country Hits Feb 6 (not on tourism site yet). Classic Country Hits event page confirms Sat Feb 6 2027 7:30pm (renter: Key West Productions)."
     },
     {
       "source": "carrollcountytourism.org",
@@ -574,7 +600,7 @@
     {
       "source": "gettysburgmajestic.org",
       "state": "ok",
-      "note": "Stored copy from Dec 23: Dancing With the Local Stars Jan 15, Mountainfilm Jan 22, Renoir film Feb 1, John Clayton & ETHEL Feb 5. engage.gettysburg.edu pages are empty shells."
+      "note": "Calendar live: Dancing With the Local Stars Fri Jan 15, Mountainfilm Fri Jan 22, Art on Screen Renoir & Love Mon Feb 1, John Clayton & ETHEL Fri Feb 5 (2027). Theatre closed Dec 24-25, 31, Jan 1."
     },
     {
       "source": "nps.gov",
@@ -583,13 +609,13 @@
     },
     {
       "source": "mainstreethanover.org",
-      "state": "ok",
-      "note": "Lists Christmas Tree Tours dates Dec 26 2026-Jan 8 2027; hanoverpahistory.org pages are still the 2025 season, so held. Valen-Tour page is the 2026 edition."
+      "state": "failed",
+      "note": "Events list not fetchable this run; Valen-Tour/2nd Saturday pages are still the Feb 2026 edition. Christmas Tree Tours stay held: hanoverpahistory '15th Annual' page is dated Jan 5 2026 (last season) and no 2026-27 schedule is posted."
     },
     {
       "source": "adamscountywinery.com",
       "state": "ok",
-      "note": "Souper Weekends Dec 26-27 and Jan 2-3, 11am-4pm, Orrtanna; calendar shows only through Jan 3; no second host, held."
+      "note": "Souper Weekends Dec 26-27 2026 and Jan 2-3 2027 (Jan entries print 2027), 11am-4pm; verified on organiser pages."
     },
     {
       "source": "yorkcountypa.gov",
@@ -620,6 +646,16 @@
       "source": "unionmills.org",
       "state": "ok",
       "note": "No public events Dec 24-Feb 18; season resumes in April."
+    },
+    {
+      "source": "discoverhanoverpa.org",
+      "state": "distrust",
+      "note": "Borough of Hanover winter workshops post found via search is the 2026 season; not used."
+    },
+    {
+      "source": "visitpa.com",
+      "state": "ok",
+      "note": "NYE 2026-27 roundup mentions York White Rose Drop but no organiser page for this year (yorkcity.org post is Dec 2025), so left out."
     }
   ]
 }
