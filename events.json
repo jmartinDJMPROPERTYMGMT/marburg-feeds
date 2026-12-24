@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated": "2026-12-24T07:30:00-05:00",
+  "generated": "2026-12-24T10:30:00-05:00",
   "scan_window": {
     "from": "2026-12-24",
     "to": "2027-02-18"
@@ -21,6 +21,7 @@
       "verification": {
         "tier": "verified",
         "sources": [
+          "https://www.brightnightsyork.com/home",
           "https://www.oursportscentral.com/services/releases/bright-nights-tickets-on-sale/n-6419103",
           "https://downtownyorkpa.com/bright-nights/"
         ],
@@ -45,15 +46,15 @@
       "note": "A walk-through woodland light trail in a county park, open nightly through Dec 30.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
-          "https://uncoveringpa.com/?p=58448",
-          "https://www.bringfido.com/event/15154"
+          "https://yorkcountypa.gov/1310/Christmas-Magic-2026-Q-A",
+          "https://uncoveringpa.com/?p=58448"
         ],
         "checks": {
           "weekday_ok": true,
           "in_window": true,
-          "corroborated": false,
+          "corroborated": true,
           "cancellation_signals": false
         }
       }
@@ -150,6 +151,7 @@
       "verification": {
         "tier": "verified",
         "sources": [
+          "https://appellcenter.org/show/jazz-in-the-city-buena-vista/",
           "https://www.tickpick.com/buy-jazz-in-the-city-bueno-vista-social-club-tickets-capitol-theatre-at-appell-center-for-the-performing-arts-1-8-27-5pm/8394547/",
           "https://concertfix.com/concerts/york-pa+strand-theatre-at-appell-center-for-the-performing-arts"
         ],
@@ -188,6 +190,31 @@
       }
     },
     {
+      "id": "dancing-with-the-local-stars-gettysburg-2027-01-15",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "when": "Fri, Jan 15, 7 PM",
+      "title": "Dancing With the Local Stars",
+      "url": "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b",
+      "category": "Family",
+      "venue": "Majestic Theater, Gettysburg",
+      "distance": "35 min away",
+      "note": "A lighthearted local dance competition at Gettysburg's historic theatre.",
+      "status": "active",
+      "verification": {
+        "tier": "held",
+        "sources": [
+          "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": false,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
       "id": "john-candy-i-like-me-flicc-2027-01-15",
       "start": "2027-01-15",
       "end": "2027-01-15",
@@ -209,31 +236,6 @@
           "weekday_ok": true,
           "in_window": true,
           "corroborated": true,
-          "cancellation_signals": false
-        }
-      }
-    },
-    {
-      "id": "dancing-with-the-local-stars-gettysburg-2027-01-15",
-      "start": "2027-01-15",
-      "end": "2027-01-15",
-      "when": "Fri, Jan 15, 7 PM",
-      "title": "Dancing With the Local Stars",
-      "url": "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b",
-      "category": "Family",
-      "venue": "Majestic Theater, Gettysburg",
-      "distance": "35 min away",
-      "note": "A lighthearted local dance competition at Gettysburg's historic theatre.",
-      "status": "active",
-      "verification": {
-        "tier": "held",
-        "sources": [
-          "https://www.gettysburgmajestic.org/calendar/event_detail.dot?id=68f6f493-4c08-4041-8daf-db469a3def6b"
-        ],
-        "checks": {
-          "weekday_ok": true,
-          "in_window": true,
-          "corroborated": false,
           "cancellation_signals": false
         }
       }
@@ -279,7 +281,7 @@
       "verification": {
         "tier": "verified",
         "sources": [
-          "https://americanarenas.com/venue/strand-theatre-at-appell-center-for-the-performing-arts/",
+          "https://appellcenter.org/show/york-symphony-john-williams/",
           "https://concertfix.com/tours/york-symphony-orchestra-lawrence-golan-john-williams-95th-birthday+strand-theatre-at-appell-center-for-the-performing-arts+york-pa"
         ],
         "checks": {
@@ -296,21 +298,48 @@
       "end": "2027-01-28",
       "when": "Thu, Jan 28, 7 PM",
       "title": "Vitaly: An Evening of Wonders",
-      "url": "https://theater.guide/events/vitaly-an-evening-of-wonders/",
+      "url": "https://theeich.org/ovationtix_series/vitaly-an-evening-of-wonders/",
       "category": "Theatre",
       "venue": "Eichelberger Performing Arts Center, Hanover",
       "distance": "15 min away",
       "note": "A touring illusion show at Hanover's own performing arts centre.",
       "status": "active",
       "verification": {
-        "tier": "held",
+        "tier": "verified",
         "sources": [
+          "https://theeich.org/ovationtix_series/vitaly-an-evening-of-wonders/",
           "https://theater.guide/venue/eichelberger-performing-arts-center/"
         ],
         "checks": {
           "weekday_ok": true,
           "in_window": true,
-          "corroborated": false,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
+      "id": "both-sides-now-appell-2027-01-29",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "when": "Fri, Jan 29, 7:30 PM",
+      "title": "Both Sides Now: A Joni Mitchell & Leonard Cohen Story Concert",
+      "url": "https://appellcenter.org/show/both-sides-now/",
+      "category": "Live Music",
+      "venue": "Appell Center Capitol Theatre, York",
+      "distance": "40 min away",
+      "note": "A storytelling concert of Joni Mitchell and Leonard Cohen songs, a cozy Friday night out.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://appellcenter.org/show/both-sides-now/",
+          "https://concertfix.com/concerts/york-pa+strand-theatre-at-appell-center-for-the-performing-arts"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
           "cancellation_signals": false
         }
       }
@@ -347,7 +376,7 @@
       "end": "2027-01-30",
       "when": "Sat, Jan 30, 7:30 PM",
       "title": "A Taste of Ireland",
-      "url": "https://appellcenter.org/shows-and-tickets/",
+      "url": "https://appellcenter.org/show/a-taste-of-ireland/",
       "category": "Theatre",
       "venue": "Appell Center Strand Theater, York",
       "distance": "40 min away",
@@ -356,6 +385,7 @@
       "verification": {
         "tier": "verified",
         "sources": [
+          "https://appellcenter.org/show/a-taste-of-ireland/",
           "https://happeningnext.com/event/a-taste-of-ireland-york-eid1ar65r4k2q",
           "https://americanarenas.com/venue/strand-theatre-at-appell-center-for-the-performing-arts/"
         ],
@@ -420,6 +450,32 @@
       }
     },
     {
+      "id": "tull-project-appell-2027-02-06",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "when": "Sat, Feb 6, 7:30 PM",
+      "title": "CAPLIVE: The Tull Project",
+      "url": "https://appellcenter.org/show/caplive-the-tull-project/",
+      "category": "Live Music",
+      "venue": "Appell Center Capitol Theatre, York",
+      "distance": "40 min away",
+      "note": "A live tribute to Jethro Tull's prog-folk catalogue at York's intimate Capitol Theatre.",
+      "status": "active",
+      "verification": {
+        "tier": "verified",
+        "sources": [
+          "https://appellcenter.org/show/caplive-the-tull-project/",
+          "https://concertfix.com/concerts/york-pa+strand-theatre-at-appell-center-for-the-performing-arts"
+        ],
+        "checks": {
+          "weekday_ok": true,
+          "in_window": true,
+          "corroborated": true,
+          "cancellation_signals": false
+        }
+      }
+    },
+    {
       "id": "paws-kisses-hike-codorus-2027-02-14",
       "start": "2027-02-14",
       "end": "2027-02-14",
@@ -451,7 +507,7 @@
       "end": "2027-02-17",
       "when": "Wed, Feb 17, 7:30 PM",
       "title": "Punch Brothers & Jeff Tweedy: PB&J Tour",
-      "url": "https://appellcenter.org/shows-and-tickets/",
+      "url": "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
       "category": "Live Music",
       "venue": "Appell Center Strand Theater, York",
       "distance": "40 min away",
@@ -460,6 +516,7 @@
       "verification": {
         "tier": "verified",
         "sources": [
+          "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
           "https://www.eventworld.com/punch-brothers-and-jeff-tweedy-york-tickets-02-17-2027/event/615383",
           "https://concertfix.com/tours/punch-brothers-jeff-tweedy+strand-theatre-at-appell-center-for-the-performing-arts+york-pa",
           "https://jambase.com/article/punch-brothers-jeff-tweedy-pbj-tour-dates-2027"
@@ -476,8 +533,8 @@
   "source_report": [
     {
       "source": "web access",
-      "state": "changed",
-      "note": "Direct fetches of the listed source URLs were refused again (no one there to approve them in an unattended run); pages were reached only through web-search result links."
+      "state": "ok",
+      "note": "Re-run with Jason present to approve fetches: primary venue pages opened directly."
     },
     {
       "source": "events.dcnr.pa.gov",
@@ -486,8 +543,8 @@
     },
     {
       "source": "appellcenter.org",
-      "state": "failed",
-      "note": "Not reachable directly; Appell shows confirmed through concertfix.com, americanarenas.com, tickpick.com, happeningnext.com, eventworld.com."
+      "state": "ok",
+      "note": "Shows-and-tickets page readable from Jan 8 2027; confirms Jazz in the City, John Williams, Both Sides Now, Taste of Ireland, Tull Project, Punch Brothers & Jeff Tweedy. Nothing listed Dec 24-Jan 7."
     },
     {
       "source": "concertfix.com",
@@ -496,13 +553,13 @@
     },
     {
       "source": "theeich.org",
-      "state": "failed",
-      "note": "Sitemaps not reachable. Only Vitaly (Jan 28) found, on theater.guide alone; held. No Jan-Feb shows in the fall-season announcement."
+      "state": "ok",
+      "note": "ovationtix_series sitemap readable (16 series). Series pages print dates: only Vitaly (Thu Jan 28 2027, 7 PM) falls in the window; next is Victor Trevino Jr Elvis tribute Sun Feb 21."
     },
     {
       "source": "westminstermd.gov",
-      "state": "failed",
-      "note": "Calendar not reachable; the Events & Strolls page prints no dates. No city signature event falls in this window."
+      "state": "ok",
+      "note": "Calendar readable: Dec 2026 and Jan 2027 show only office closures, waste pickup and meetings; Feb 2027 list text not rendered. No city signature event in this window."
     },
     {
       "source": "carrollcountyartscouncil.org",
@@ -535,9 +592,9 @@
       "note": "Souper Weekends Dec 26-27 and Jan 2-3, 11am-4pm, Orrtanna; calendar shows only through Jan 3; no second host, held."
     },
     {
-      "source": "uncoveringpa.com",
-      "state": "changed",
-      "note": "Christmas Magic page states Nov 27-Dec 30 2026 but is an old article updated in place; official yorkcountypa.gov page not reachable this run, so Christmas Magic dropped to held."
+      "source": "yorkcountypa.gov",
+      "state": "ok",
+      "note": "Christmas Magic 2026 Q&A confirms Nov 27-Dec 30 2026, closed Dec 24-25; weather cancellations emailed by 2pm."
     },
     {
       "source": "yorkcity.org",
@@ -548,6 +605,16 @@
       "source": "destinationgettysburg.com",
       "state": "distrust",
       "note": "Not used per standing instruction; its 'New Year's Eve 2026 on Lincoln Square' listing had no other host, left out."
+    },
+    {
+      "source": "brightnightsyork.com",
+      "state": "ok",
+      "note": "Confirms Nov 20-Dec 27 2026; Dec 23 was closed for weather."
+    },
+    {
+      "source": "carrollcountyfarmmuseum.org",
+      "state": "ok",
+      "note": "Free museum admission Jan-Feb 2027 (own site only, left out)."
     },
     {
       "source": "unionmills.org",
